@@ -1,3 +1,5 @@
 
 
-Ссылка на [Github Pages](https://djedra.github.io/RxJS_3/)
+Ссылка на [Github Pages][def]
+
+[def]: https://djedra.github.io/RxJS_3/
